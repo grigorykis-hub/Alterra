@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:30:31.816703+00:00",
+  "updated_at": "2026-12-17T14:44:01.277774+00:00",
   "channels": [
     {
       "name": "Сайт",
@@ -47,18 +47,18 @@
     "vk_total": 432,
     "vk_growth_30d": 0,
     "tg_total": 800,
-    "tg_growth_30d": -2
+    "tg_growth_30d": 0
   },
   "vk_posts": [
     {
       "date": "2026-12-14",
       "topic": "🏡 Планируете строить дом в 2027 году? Есть смысл договоритьс...",
       "format": "Фото",
-      "reach": 139,
+      "reach": 140,
       "likes": 2,
       "comments": 0,
       "reposts": 0,
-      "er": 1.44,
+      "er": 1.43,
       "ctr": 0.0,
       "clicks": 0,
       "leads": 0,

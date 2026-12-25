@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:13:28.258769+00:00",
+  "updated_at": "2026-12-25T15:19:32.695454+00:00",
   "channels": [
     {
       "name": "Сайт",
@@ -47,7 +47,7 @@
     "vk_total": 427,
     "vk_growth_30d": 0,
     "tg_total": 730,
-    "tg_growth_30d": -2
+    "tg_growth_30d": 0
   },
   "vk_posts": [
     {
